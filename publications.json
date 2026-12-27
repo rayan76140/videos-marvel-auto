@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "episode-1",
+  "sujet": "Hulk gris en 1962 ; Robert Downey Jr et la nourriture cachee ; chawarma tourne apres l'avant-premiere ; univers 616 ; bruit de marteau a la fin d'Endgame",
+  "compte": "6b318409ff36e1dda2037cae",
+  "service": "tiktok",
+  "post": "6b3185b97b4f623d929f92dd",
+  "voix": "gemini",
+  "quand": "2026-12-28T11:30:00.000Z"
+ },
+ {
+  "slug": "episode-1",
+  "sujet": "Hulk gris en 1962 ; Robert Downey Jr et la nourriture cachee ; chawarma tourne apres l'avant-premiere ; univers 616 ; bruit de marteau a la fin d'Endgame",
+  "compte": "6b318441ff36e1dda2037f1c",
+  "service": "youtube",
+  "post": "6b3185ba31208f43e1b575f2",
+  "voix": "gemini",
+  "quand": "2026-12-28T11:30:00.000Z"
+ },
+ {
+  "slug": "spider-man-refuse",
+  "sujet": "Spider-Man a failli ne jamais exister / Le costume noir de Spider-Man vient d'un fan / La réplique culte de Thor vient d'un enfant",
+  "compte": "6b318441ff36e1dda2037f1c",
+  "service": "youtube",
+  "ignore": true,
+  "voix": "gemini",
+  "quand": "2026-12-28T17:30:00.000Z"
+ },
+ {
+  "slug": "spider-man-refuse",
+  "sujet": "Spider-Man a failli ne jamais exister / Le costume noir de Spider-Man vient d'un fan / La réplique culte de Thor vient d'un enfant",
+  "compte": "6b318409ff36e1dda2037cae",
+  "service": "tiktok",
+  "post": "6b319322cd21efd262c5e08f",
+  "voix": "gemini",
+  "quand": "2026-12-28T17:30:00.000Z"
+ }
+]

@@ -1,0 +1,9 @@
+{
+ "name": "videos-marvel",
+ "private": true,
+ "dependencies": {
+  "@fontsource-variable/inter-tight": "5.3.1",
+  "puppeteer-core": "26.3.0",
+  "three": "0.188.0"
+ }
+}

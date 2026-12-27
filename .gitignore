@@ -1,0 +1,11 @@
+node_modules/
+cle*.txt
+*.mp4
+*.wav
+*.ogg
+*.jpg
+*.png
+*.txt
+episodes/*/*
+!episodes/*/script.json
+episodes/test*/
