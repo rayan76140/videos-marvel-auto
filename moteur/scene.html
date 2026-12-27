@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url(/node_modules/@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2);font-weight:100 900}
+body{margin:0;background:#000;overflow:hidden}canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style><script src="/ep/timeline.js"></script><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script></head>
+<body><canvas id="g" width="1080" height="1920"></canvas><canvas id="f" width="1080" height="1920"></canvas>
+<script type="module">
+await document.fonts.load('900 80px Inter');await document.fonts.ready;
+const {W,H,al,cl,mix,out,rend}=await import('./kit.js'),DE=await import('./decors.js'),{LIEUX}=await import('./lieux.js'),{monte}=await import('./jeu.js');
+const c=document.getElementById('f').getContext('2d'),X={},norm=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
+let nua;TL.sections.forEach((s,i)=>{if(s.decor==='nuages')X[i]=nua??=DE.nuages(s);else{const d=(LIEUX[s.decor]||DE[s.decor])(s);X[i]={s:d.s,joue:monte(d,s)}}});
+const chocs=[...TL.gros.map(g=>g.t),...TL.sections.slice(1).map(s=>s.t0+.18)],coupes=TL.sections.slice(1).map(s=>s.t0);
+const etin=[...TL.gros.map(g=>g.t)];
+window.seek=t=>{
+  const i=Math.max(0,TL.sections.findLastIndex(s=>t>=s.t0)),S=TL.sections[i],d=X[i],mot=(l,m)=>{const q=TL.mots[i][l]?.findLast(w=>norm(w.w).includes(norm(m)));return q?q.t:null};
+  let k=0;for(const q of chocs)if(t>=q)k+=.16*Math.exp(-(t-q)*8)*Math.sin((t-q)*70);
+  const s2=d.joue?d.joue(t,k*.6,mot):(d.maj(t,S,k,i>0,mot)||d.s);let vit=0;for(const q of coupes){const a=Math.abs(t-q);if(a<.4)vit=Math.max(vit,.16*(1-a/.4))}for(const q of etin){const a=t-q;if(a>=0&&a<.3)vit=Math.max(vit,.09*(1-a/.3))}
+  rend(s2,vit,cl((t-TL.D+.3)/.3));c.clearRect(0,0,W,H);
+  if(S.pluie){c.strokeStyle='rgba(170,205,255,.28)';c.lineWidth=3;for(let j=0;j<60;j++){const v=1500+al(j)*900,x=al(j+20)*1300-60,y=(al(j+50)*H+t*v)%(H+200)-100;c.beginPath();c.moveTo(x,y);c.lineTo(x-9,y+60+al(j)*50);c.stroke()}}
+  c.globalCompositeOperation='lighter';const pc=S.decor==='forge'?'255,140,60':S.decor==='studio'?'190,205,255':'255,210,140';for(let j=0;j<34;j++){const z=.3+al(j+7),x=(al(j)*W+Math.sin(t+j)*50+t*50*z)%W,y=(al(j+80)*H-t*90*z+H*20)%H,r=2+z*6,g=c.createRadialGradient(x,y,0,x,y,r*2);g.addColorStop(0,`rgba(${pc},.6)`);g.addColorStop(1,`rgba(${pc},0)`);c.fillStyle=g;c.fillRect(x-r*2,y-r*2,r*4,r*4)}
+  for(const q of etin){const a=t-q;if(a<0||a>.45)continue;for(let j=0;j<38;j++){const an=al(j+q*10)*6.283,r=out(a/.45)*(300+al(j)*560);c.strokeStyle=`rgba(255,${190+al(j)*60|0},120,${1-a/.45})`;c.lineWidth=3+al(j+3)*6;c.beginPath();c.moveTo(W/2+Math.cos(an)*r,H*.34+Math.sin(an)*r);c.lineTo(W/2+Math.cos(an)*(r+80),H*.34+Math.sin(an)*(r+80));c.stroke()}}
+  c.globalCompositeOperation='source-over';
+  for(const q of coupes){const a=(t-q)/.28;if(Math.abs(a)>=1)continue;const f=1-Math.abs(a);for(let j=0;j<26;j++){const x=al(j+q)*W,y=al(j+q+40)*H+a*260,r=(260+al(j)*300)*(.4+f),g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(24,14,34,${f})`);g.addColorStop(1,'rgba(24,14,34,0)');c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r)}}
+  {const g=c.createLinearGradient(0,120,0,640);g.addColorStop(0,'rgba(8,4,18,0)');g.addColorStop(.35,'rgba(8,4,18,.42)');g.addColorStop(.62,'rgba(8,4,18,.36)');g.addColorStop(1,'rgba(8,4,18,0)');c.fillStyle=g;c.fillRect(0,120,W,520)}
+  const q=TL.caps.find(z=>t>=z.t-.04&&t<z.f);if(q){const pt=82,lig=[[]];let n=0;c.font=`700 ${pt}px Inter`;for(const w of q.w){const l=w.w.length+1;if(n+l>18&&lig.at(-1).length){lig.push([]);n=0}lig.at(-1).push(w);n+=l}const e=.88+.12*out((t-q.t+.04)/.12);c.save();c.translate(W/2,310);c.scale(e,e);c.textBaseline='middle';c.lineJoin='round';const es=c.measureText(' ').width;lig.forEach((l,j)=>{let x=-(l.reduce((z,w)=>z+c.measureText(w.w).width,0)+es*(l.length-1))/2;for(const w of l){const a=cl((t-w.t+.1)/.1);c.globalAlpha=a;c.lineWidth=14;c.strokeStyle='#0a0612';c.strokeText(w.w,x,j*96);c.fillStyle=w.o?'#ffc83a':'#fff';c.fillText(w.w,x,j*96);x+=c.measureText(w.w).width+es}});c.restore()}
+  const g=TL.gros.find(z=>t>=z.t&&t<z.f);if(g){const e=mix(1.8,1,out((t-g.t)/.16));let pt=230;do{c.font=`900 ${pt}px Inter`;pt-=8}while(c.measureText(g.txt).width>W*.86);c.save();c.translate(W/2,370);c.scale(e,e);c.rotate(-.03);c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';c.lineWidth=40;c.strokeStyle='#0a0612';c.strokeText(g.txt,0,0);c.fillStyle='#7a1a10';c.fillText(g.txt,8,10);c.fillStyle=g.col;c.fillText(g.txt,0,0);c.restore()}
+  return true};
+window.pret=true;
+</script></body></html>
