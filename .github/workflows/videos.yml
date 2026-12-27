@@ -1,0 +1,58 @@
+name: Videos Marvel
+on:
+  schedule:
+    - cron: '37 4 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: essai = rien n'est publie
+        type: choice
+        options: [essai, publier]
+        default: essai
+permissions:
+  contents: write
+concurrency:
+  group: videos-marvel
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Installer
+        run: |
+          npm ci --no-audit --no-fund --ignore-scripts
+          command -v ffmpeg || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          git config user.name "videos-auto"
+          git config user.email "videos-auto@users.noreply.github.com"
+      - name: Fabriquer
+        env:
+          SECRET_GEMINI: ${{ secrets.CLE_GEMINI }}
+          SECRET_BUFFER: ${{ secrets.CLE_BUFFER }}
+          MODE: ${{ inputs.mode || 'publier' }}
+          LEGER: '1'
+          IPS: '15'
+          COEURS: '2'
+          SANS_GPU: '1'
+        run: |
+          test -n "$SECRET_GEMINI" && test -n "$SECRET_BUFFER" || { echo "Il manque une cle dans les secrets GitHub"; exit 1; }
+          printf '%s' "$SECRET_GEMINI" > "$RUNNER_TEMP/gemini"
+          printf '%s' "$SECRET_BUFFER" > "$RUNNER_TEMP/buffer"
+          unset SECRET_GEMINI SECRET_BUFFER
+          export CLE_GEMINI="$RUNNER_TEMP/gemini" CLE_BUFFER="$RUNNER_TEMP/buffer" CHROME="$(command -v google-chrome)"
+          node auto.mjs "$MODE"
+      - name: Garder la video d'essai
+        if: ${{ always() && inputs.mode == 'essai' }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: essai
+          path: |
+            episodes/*/*.mp4
+            episodes/*/script.json
+          retention-days: 3
+          if-no-files-found: ignore
