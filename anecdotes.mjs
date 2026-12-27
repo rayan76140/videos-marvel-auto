@@ -190,4 +190,24 @@ export const ANECDOTES = [
     ['Dès le numéro suivant, elle devient *dorée*.', 'surpris', 'bravo', { carte: ['1963', 'grise, puis dorée', J] }],
     ['Dans l\'histoire, c\'est sa petite amie qui lui *conseille* cette couleur.', 'ecoute', 'idee'],
     ['En vrai, le gris posait des soucis à l\'*imprimerie*, comme pour Hulk.', 'chuchote', 'surpris']] },
+  { id: 'peter-iron-man-2', genre: 'theorie', origine: 'fans', d: 'expoNocturne', ti: 'Spider-Man était déjà caché dans Iron Man 2', te: 'on a déjà vu Spider-Man *enfant*.', src: ['https://www.hollywoodreporter.com/movies/movie-news/spider-man-homecoming-how-did-peter-parker-end-up-iron-man-2-1017205/', 'https://www.slashfilm.com/551756/spider-man-in-iron-man-2'],
+    a: HOLLAND, b: { haut: '#e8402e', cheveux: '#5a3820', coupe: 'raie', taille: .72 }, ob: 'masque', arr: 1, l: [
+    ['et si Spider-Man était *déjà* là, caché dans Iron Man 2 ?', 'raconte', ''],
+    ['Un petit garçon masqué tient tête à un robot, et Iron Man le *sauve*.', 'montre', 'fier'],
+    ['Les fans ont fait le calcul : son âge et le quartier *collent*.', 'reflechit', 'oui', { carte: ['Le Queens', 'le quartier de Peter', J] }],
+    ['Et en 2017, Tom Holland a *confirmé* : c\'était bien Peter Parker !', 'surpris', 'fete', { gros: ['CONFIRMÉ !', V, 'confirme'] }]] },
+  { id: 'marteau-semblant', genre: 'theorie', origine: 'fans', d: 'salonPanorama', ti: 'Captain America a fait semblant avec le marteau de Thor', te: 'Captain America a *menti* à Thor.', src: ['https://www.gamesradar.com/captain-america-could-lift-mjolnir-before-avengers-endgame-according-to-the-russos', 'https://cinemablend.com/news/2471940/kevin-feige-has-settled-a-captain-america-avengers-endgame-debate'],
+    a: { haut: '#3a5a9a', cheveux: '#c89a50', coupe: 'raie', yeux: '#4a88c8', carrure: 1.15 }, b: { ...HEMSWORTH, haut: '#7a2a3a' }, l: [
+    ['Captain America a fait *semblant* de ne pas pouvoir lever le marteau.', 'raconte', 'ecoute'],
+    ['À la fête des Avengers, il tire, et le marteau bouge d\'un *cheveu*.', 'montre', 'choque', { gros: ['IL BOUGE !', R, 'cheveu'] }],
+    ['Regarde Thor : d\'un coup, il ne *sourit* plus.', 'designe', 'peur'],
+    ['La théorie : il se serait arrêté pour ne pas *vexer* son ami.', 'chuchote', 'triste'],
+    ['Plus tard, les réalisateurs d\'Endgame ont dit y croire *aussi*.', 'fier', 'bravo']] },
+  { id: 'peuple-groot', genre: 'theorie', origine: 'maison', d: 'classeSpatiale', ti: 'Il existait des milliers de Groot', te: 'Groot n\'était peut-être pas *seul*.', src: ['https://www.cbr.com/avengers-infinity-war-thor-speaks-groot-real-reason/', 'https://comicbook.com/marvel/news/avengers-infinity-war-thor-groot-james-gunn-reveals-actually-understands/'],
+    a: { femme: 1, haut: '#e8a030', veste: '#3a7a6a', cheveux: '#5a2a1a', coupe: 'chignon', lunettes: '#2a1c16' }, b: { haut: '#6a4ac8', cheveux: '#2a1c14', coupe: 'boucle', peau: '#a8683f', taille: .74 }, ob: 'arbre', l: [
+    ['et si le peuple de Groot était *célèbre* dans toute la galaxie ?', 'raconte', 'ecoute'],
+    ['L\'indice ? Thor comprend Groot, et dit l\'avoir appris à l\'*école*.', 'idee', 'oui', { carte: ['Option Groot', 'au programme sur Asgard', J] }],
+    ['Or, on n\'enseigne pas une langue que *personne* ne parle !', 'non', 'reflechit'],
+    ['Il y avait peut-être des *milliers* de Groot, partout.', 'surpris', 'choque', { gros: ['DES MILLIERS', V, 'milliers'] }],
+    ['C\'est notre théorie maison. Ou alors, Thor *blaguait* !', 'rit', 'hausse']] },
 ];

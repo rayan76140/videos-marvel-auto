@@ -12,6 +12,17 @@ const DEBUTS = [
   'Trois secrets Marvel que *personne* ne raconte.',
   'Tu crois tout savoir sur Marvel ? Voici trois *secrets*.'
 ];
+const DEBUTS_THEORIES = [
+  'Trois *théories* Marvel qui changent tout.',
+  'Et si Marvel nous *cachait* des choses ? Voici trois théories.',
+  'Trois théories Marvel *complètement* folles, mais qui se tiennent.',
+  'Après ces trois *théories*, tu ne verras plus Marvel pareil.'
+];
+const scripts = () => {
+  const d = R + 'episodes/';
+  return fs.existsSync(d) ? fs.readdirSync(d).filter(s => !/^test\d/.test(s) && fs.existsSync(d + s + '/script.json')).map(s => JSON.parse(fs.readFileSync(d + s + '/script.json', 'utf8'))) : [];
+};
+export const genre = a => a.genre || 'anecdote';
 
 export const utilisees = () => {
   const d = R + 'episodes/';
@@ -32,25 +43,33 @@ export const choisir = l => {
   return r;
 };
 
-export const compose = (liste = choisir(restantes()), pris = lieuxPris()) => {
+export const suivante = (l = restantes()) => {
+  const s = scripts().filter(x => x.anecdotes), t = s.filter(x => x.genre === 'theorie').length;
+  const ordre = t < s.length - t ? ['theorie', 'anecdote'] : ['anecdote', 'theorie'];
+  const choix = ordre.map(g => choisir(l.filter(a => genre(a) === g)));
+  return choix.find(x => x.length === 3) || [];
+};
+
+export const compose = (liste = suivante(), pris = lieuxPris()) => {
   const libres = MONDES.filter(m => !pris.has(m));
   if (libres.length < 2) throw Error('PLUS ASSEZ DE DECORS');
   if (liste.length < 3) throw Error('PLUS ASSEZ D\'ANECDOTES');
-  const [x, y, z] = liste, n = utilisees().length / 3 | 0;
+  const [x, y, z] = liste, th = genre(x) === 'theorie', n = scripts().filter(s => s.anecdotes && (s.genre === 'theorie') === th).length;
   const secret = (s, i) => ({
     decor: s.d, a: s.a, b: s.b, objet: s.o, objetB: s.ob, arrive: s.arr,
-    lignes: s.l.map(([t, a, b, e], k) => ({ t: k ? t : `Secret numéro ${NOMS[i]} : ${t}`, a, b, ...e }))
+    lignes: s.l.map(([t, a, b, e], k) => ({ t: k ? t : `${th ? 'Théorie' : 'Secret'} numéro ${NOMS[i]} : ${t}`, a, b, ...e }))
   });
   return {
+    genre: th ? 'theorie' : 'anecdote',
     anecdotes: liste.map(a => a.id),
     sujet: liste.map(a => a.ti).join(' / '),
-    titre_youtube: (x.ti + ' (et 2 autres secrets Marvel)').slice(0, 100),
-    legende: `${x.ti} ! Et le numéro 3 est encore plus fou. Tu en connaissais combien ? Vidéo de fan, non officielle. #marvel #mcu #anecdotes #cinema #comics`,
+    titre_youtube: (x.ti + (th ? ' ? 3 théories Marvel' : ' (et 2 autres secrets Marvel)')).slice(0, 100),
+    legende: th ? `${x.ti} ? Et la théorie numéro 3 est encore plus folle. Tu y crois ? Théories de fans, rien d'officiel. Vidéo de fan, non officielle. #marvel #mcu #theorie #cinema #comics` : `${x.ti} ! Et le numéro 3 est encore plus fou. Tu en connaissais combien ? Vidéo de fan, non officielle. #marvel #mcu #anecdotes #cinema #comics`,
     miniature_ms: 2000,
     sections: [
-      { decor: libres[0], nombre: '3', a: FAN, objet: 'comics', lignes: [{ t: DEBUTS[n % DEBUTS.length], a: 'surpris raconte@secrets raconte@marvel' }, { t: 'Et le dernier, ' + z.te, a: 'chuchote', plan: 'duo' }] },
+      { decor: libres[0], nombre: '3', a: FAN, objet: 'comics', lignes: [{ t: th ? DEBUTS_THEORIES[n % DEBUTS_THEORIES.length] : DEBUTS[n % DEBUTS.length], a: 'surpris raconte@secrets raconte@marvel' }, { t: (th ? 'Et la dernière : ' : 'Et le dernier, ') + z.te, a: 'chuchote', plan: 'duo' }] },
       ...liste.map(secret),
-      { decor: libres[1], nombre: '?/3', a: FAN, lignes: [{ t: 'Alors, tu en connaissais *combien* sur trois ?', a: 'hausse' }, { t: 'Dis-le en *commentaire*, et abonne-toi pour la suite !', a: 'montre fete@abonne', plan: 'duo' }] }
+      { decor: libres[1], nombre: '?/3', a: FAN, lignes: [{ t: th ? 'Alors, tu crois à *combien* de théories sur trois ?' : 'Alors, tu en connaissais *combien* sur trois ?', a: 'hausse' }, { t: th ? 'Donne ta *théorie* en commentaire, et abonne-toi pour la suite !' : 'Dis-le en *commentaire*, et abonne-toi pour la suite !', a: 'montre fete@abonne', plan: 'duo' }] }
     ]
   };
 };

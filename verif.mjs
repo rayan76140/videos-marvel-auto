@@ -27,7 +27,13 @@ for (const a of A) {
 const ANCIENNES = 30;
 for (const a of A.slice(ANCIENNES)) {
   const sites = new Set((a.src || []).map(u => { try { return new URL(u).hostname.replace('www.', ''); } catch { return ''; } }).filter(Boolean));
-  if (sites.size < 2) dit(a.id, 'il faut 2 sites differents dans src');
+  if (a.genre && a.genre !== 'theorie') dit(a.id, 'genre inconnu', a.genre);
+  if (a.genre === 'theorie') {
+    if (!['fans', 'maison'].includes(a.origine)) dit(a.id, 'origine : fans ou maison');
+    if (!sites.size) dit(a.id, 'il faut au moins 1 page dans src pour les indices');
+    if (!/th[ée]orie|et si |peut-être/i.test(a.l.map(x => x[0]).join(' '))) dit(a.id, 'le texte doit dire que c\'est une theorie');
+    if (a.origine === 'maison' && !/notre théorie/i.test(a.l.map(x => x[0]).join(' '))) dit(a.id, 'dire « notre théorie maison »');
+  } else if (sites.size < 2) dit(a.id, 'il faut 2 sites differents dans src');
   if (a.ti.length > 75) dit(a.id, 'titre trop long');
   if (a.l.length < 4 || a.l.length > 5) dit(a.id, '4 ou 5 phrases');
 }

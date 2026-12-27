@@ -80,7 +80,7 @@ try {
 }
 
 const reste = Math.floor(restantes().length / 3);
-bilan.push((reste < 5 ? 'ATTENTION, il faut ajouter des anecdotes. ' : '') + 'Vidéos encore possibles : ' + reste);
+bilan.push((reste < 3 ? 'ATTENTION, le stock est presque vide : la recharge Claude ne tourne peut-etre plus. ' : '') + 'Vidéos encore possibles : ' + reste);
 const texte = '\nBILAN\n' + bilan.join('\n\n');
 console.log(texte);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, texte + '\n');

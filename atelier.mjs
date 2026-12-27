@@ -2,33 +2,38 @@ import fs from 'fs';
 import { createHash } from 'crypto';
 import { spawnSync } from 'child_process';
 import { ANECDOTES } from './anecdotes.mjs';
-import { choisir, compose, lieuxPris, restantes, MONDES } from './compose.mjs';
+import { choisir, compose, genre, lieuxPris, restantes, MONDES } from './compose.mjs';
 
 const R = import.meta.dirname + '/';
 const FICHIERS = ['anecdotes.mjs', 'moteur/lieux.js'];
-const CIBLE = 12, MAX = 3;
+const CIBLE = 6, MAX = 3;
 const [ordre, nombre] = process.argv.slice(2);
 const git = (...a) => spawnSync('git', a, { cwd: R, encoding: 'utf8' });
 const node = (...a) => spawnSync(process.execPath, a, { cwd: R, encoding: 'utf8' });
 const empreinte = () => createHash('sha256').update(FICHIERS.map(f => fs.readFileSync(R + f)).join('\n')).digest('hex');
 const arret = m => { console.log('STOP : ' + m); process.exit(1); };
 
-export const possibles = () => {
-  const pris = lieuxPris();
-  let l = restantes(), n = 0;
+const series = g => {
+  let l = restantes().filter(a => genre(a) === g), n = 0;
   while (true) {
-    const x = choisir(l), libres = MONDES.filter(m => !pris.has(m));
-    if (x.length < 3 || libres.length < 2) return n;
-    libres.slice(0, 2).forEach(m => pris.add(m));
+    const x = choisir(l);
+    if (x.length < 3) return n;
     l = l.filter(a => !x.includes(a));
     n++;
   }
 };
+export const stock = () => {
+  const pris = lieuxPris(), a = series('anecdote'), t = series('theorie');
+  const m = MONDES.filter(x => !pris.has(x)).length / 2 | 0;
+  return { a, t, m, total: Math.min(a + t, m) };
+};
 
 if (ordre === 'etat') {
-  const n = possibles();
-  console.log('videos en stock', n);
-  console.log('A FAIRE', Math.max(0, Math.min(MAX, CIBLE - n)));
+  const s = stock();
+  console.log('videos en stock', s.total, ': anecdotes', s.a, ', theories', s.t, ', mondes pour', s.m);
+  let a = 0, t = 0;
+  while (a + t < MAX && (s.a + a < CIBLE || s.t + t < CIBLE)) if (s.t + t <= s.a + a) t++; else a++;
+  console.log('A FAIRE', a + t, ':', a, 'videos d\'anecdotes et', t, 'videos de theories');
   console.log('anecdotes deja prises :\n' + ANECDOTES.map(a => a.id + ' : ' + a.ti).join('\n'));
   console.log('lieux deja pris :', ANECDOTES.map(a => a.d).join(' '));
   console.log('mondes deja pris :', MONDES.map(m => m.slice(6)).join(' '));
@@ -46,6 +51,7 @@ if (ordre === 'voir') {
     const l = ANECDOTES.slice(-3 * n).slice(i * 3, i * 3 + 3), m = MONDES.slice(-2 * n).slice(i * 2, i * 2 + 2);
     fs.rmSync(d, { recursive: true, force: true });
     fs.mkdirSync(d, { recursive: true });
+    if (new Set(l.map(genre)).size > 1) { console.log(s, 'melange anecdotes et theories : les ajouter par groupes de 3'); ok = false; }
     if (choisir(l).length < 3) { console.log(s, 'deux anecdotes de cette video ont les memes personnages'); ok = false; }
     fs.writeFileSync(d + 'script.json', JSON.stringify(compose(l, new Set(MONDES.filter(x => !m.includes(x))))));
     const a = node('voix.mjs', s, 'maquette'), b = a.status ? a : node('rendu.mjs', s, 'essai');
@@ -71,7 +77,7 @@ if (ordre === 'envoyer') {
   if (c.status) arret('commit : ' + c.stdout + c.stderr);
   for (let i = 0; i < 4; i++) {
     const p = git('push', 'origin', 'HEAD:main');
-    if (!p.status) { console.log('ENVOYE, videos en stock', possibles()); process.exit(0); }
+    if (!p.status) { console.log('ENVOYE, videos en stock', stock().total); process.exit(0); }
     console.log(p.stderr.slice(-300));
     git('pull', '--rebase', 'origin', 'main');
     await new Promise(r => setTimeout(r, 5000));
