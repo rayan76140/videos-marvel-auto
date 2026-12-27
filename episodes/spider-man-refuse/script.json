@@ -1,0 +1,214 @@
+{
+ "anecdotes": [
+  "spider-man-refuse",
+  "costume-noir-fan",
+  "ami-du-travail"
+ ],
+ "sujet": "Spider-Man a failli ne jamais exister / Le costume noir de Spider-Man vient d'un fan / La réplique culte de Thor vient d'un enfant",
+ "titre_youtube": "Spider-Man a failli ne jamais exister (et 2 autres secrets Marvel)",
+ "legende": "Spider-Man a failli ne jamais exister ! Et le numéro 3 est encore plus fou. Tu en connaissais combien ? Vidéo de fan, non officielle. #marvel #mcu #anecdotes #cinema #comics",
+ "miniature_ms": 2000,
+ "sections": [
+  {
+   "decor": "monde_montgolfieres",
+   "nombre": "3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "objet": "comics",
+   "lignes": [
+    {
+     "t": "Trois *secrets* Marvel que même les vrais fans ont ratés.",
+     "a": "surpris raconte@secrets raconte@marvel"
+    },
+    {
+     "t": "Et le dernier, c'est un *enfant* qui a trouvé la réplique.",
+     "a": "chuchote",
+     "plan": "duo"
+    }
+   ]
+  },
+  {
+   "decor": "bureauEditeur",
+   "a": {
+    "haut": "#f2ead8",
+    "veste": "#54386e",
+    "cravate": "#d8962a",
+    "cheveux": "#8a8580",
+    "coupe": "raie",
+    "moustache": 1,
+    "lunettes": "#2a1c16"
+   },
+   "b": {
+    "haut": "#ffffff",
+    "veste": "#3a4a6a",
+    "cravate": "#c8322a",
+    "cheveux": "#e4e0d8",
+    "coupe": "raie",
+    "lunettes": "#5a3a1a",
+    "carrure": 1.12
+   },
+   "objet": "scenario",
+   "lignes": [
+    {
+     "t": "Secret numéro un : Spider-Man a failli ne *jamais* exister.",
+     "a": "raconte",
+     "b": "ecoute"
+    },
+    {
+     "t": "Quand Stan Lee le propose, son éditeur trouve l'idée *nulle*.",
+     "a": "montre",
+     "b": "non"
+    },
+    {
+     "t": "D'après Stan Lee, il lui répond : les gens *détestent* les araignées !",
+     "a": "triste",
+     "b": "colere",
+     "gros": [
+      "BEURK !",
+      "#7dff5a",
+      "detestent"
+     ]
+    },
+    {
+     "t": "Alors il le glisse dans un magazine sur le point de *s'arrêter*.",
+     "a": "chuchote",
+     "b": "hausse",
+     "carte": [
+      "1962",
+      "dernier numéro",
+      "#ffc83a"
+     ]
+    },
+    {
+     "t": "Résultat : un énorme *carton*, et une série à son nom.",
+     "a": "fete",
+     "b": "choque"
+    }
+   ]
+  },
+  {
+   "decor": "chambreAdo",
+   "a": {
+    "haut": "#e8a030",
+    "cheveux": "#5a3018",
+    "coupe": "boucle"
+   },
+   "b": {
+    "haut": "#ffffff",
+    "veste": "#4a5a3a",
+    "cravate": "#d8962a",
+    "cheveux": "#4a3020",
+    "coupe": "raie",
+    "carrure": 1.15
+   },
+   "objet": "scenario",
+   "objetB": "billets",
+   "lignes": [
+    {
+     "t": "Secret numéro deux : le costume *noir* de Spider-Man, c'est l'idée d'un fan.",
+     "a": "raconte",
+     "b": "ecoute"
+    },
+    {
+     "t": "Au début des années 80, Randy Schueller envoie son idée à *Marvel*.",
+     "a": "montre",
+     "b": "reflechit"
+    },
+    {
+     "t": "Le patron de la rédaction lui répond : je te l'*achète*.",
+     "a": "surpris",
+     "b": "montre"
+    },
+    {
+     "t": "Le prix ? *220* dollars.",
+     "a": "choque",
+     "b": "oui",
+     "gros": [
+      "220 $",
+      "#7dff5a",
+      "220"
+     ]
+    },
+    {
+     "t": "Et ce costume a fini par donner naissance à *Venom* !",
+     "a": "fier",
+     "b": "surpris"
+    }
+   ]
+  },
+  {
+   "decor": "arene",
+   "a": {
+    "haut": "#a8382a",
+    "cheveux": "#d8b060",
+    "coupe": "raie",
+    "barbe": 1,
+    "yeux": "#4a88c8",
+    "carrure": 1.16
+   },
+   "b": {
+    "haut": "#ffd23a",
+    "cheveux": "#5a3820",
+    "coupe": "boucle",
+    "taille": 0.74
+   },
+   "arrive": 1,
+   "lignes": [
+    {
+     "t": "Secret numéro trois : dans Thor Ragnarok, la réplique la plus drôle n'est *pas* des scénaristes.",
+     "a": "raconte",
+     "b": ""
+    },
+    {
+     "t": "Ce jour-là, un enfant malade visite le *tournage* pour réaliser son rêve.",
+     "a": "parle",
+     "b": "fete"
+    },
+    {
+     "t": "Entre deux prises, il dit à Chris Hemsworth : dis que c'est un ami du *travail* !",
+     "a": "ecoute",
+     "b": "idee",
+     "gros": [
+      "GÉNIAL !",
+      "#ffc83a",
+      "travail"
+     ]
+    },
+    {
+     "t": "Thor le dit en voyant *Hulk*, et toute la salle éclate de rire.",
+     "a": "rit",
+     "b": "bravo"
+    }
+   ]
+  },
+  {
+   "decor": "monde_ocean",
+   "nombre": "?/3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "lignes": [
+    {
+     "t": "Alors, tu en connaissais *combien* sur trois ?",
+     "a": "hausse"
+    },
+    {
+     "t": "Dis-le en *commentaire*, et abonne-toi pour la suite !",
+     "a": "montre fete@abonne",
+     "plan": "duo"
+    }
+   ]
+  }
+ ]
+}
