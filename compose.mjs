@@ -3,7 +3,7 @@ import { ANECDOTES } from './anecdotes.mjs';
 
 const R = import.meta.dirname + '/';
 const FAN = { haut: '#2f68b8', bas: '#34406a', cheveux: '#4a2a18', cape: '#b8281f', chaussures: '#d8d0c0', yeux: '#4a6a3a' };
-export const MONDES = ['montgolfieres', 'ocean', 'jungle', 'lune', 'bonbons', 'camping', 'cristaux', 'fleurs', 'horlogerie', 'canyon', 'confettis', 'lanternes', 'jouets', 'volcan', 'ileVolante', 'automne', 'villePapier', 'champignons', 'livresGeants', 'banquise'].map(m => 'monde_' + m);
+export const MONDES = [...fs.readFileSync(R + 'moteur/lieux.js', 'utf8').split('const MONDES = {')[1].matchAll(/^  (\w+): /gm)].map(m => 'monde_' + m[1]);
 const NOMS = ['un', 'deux', 'trois'];
 const DEBUTS = [
   'Trois *secrets* Marvel que même les vrais fans ont ratés.',
@@ -15,17 +15,17 @@ const DEBUTS = [
 
 export const utilisees = () => {
   const d = R + 'episodes/';
-  return fs.existsSync(d) ? fs.readdirSync(d).filter(s => fs.existsSync(d + s + '/script.json')).flatMap(s => JSON.parse(fs.readFileSync(d + s + '/script.json', 'utf8')).anecdotes || []) : [];
+  return fs.existsSync(d) ? fs.readdirSync(d).filter(s => !/^test\d/.test(s) && fs.existsSync(d + s + '/script.json')).flatMap(s => JSON.parse(fs.readFileSync(d + s + '/script.json', 'utf8')).anecdotes || []) : [];
 };
 
 export const lieuxPris = () => {
   const d = R + 'episodes/';
-  return new Set(fs.readdirSync(d).filter(s => fs.existsSync(d + s + '/script.json')).flatMap(s => (JSON.parse(fs.readFileSync(d + s + '/script.json', 'utf8')).sections || []).map(x => x.decor)));
+  return new Set(fs.readdirSync(d).filter(s => !/^test\d/.test(s) && fs.existsSync(d + s + '/script.json')).flatMap(s => (JSON.parse(fs.readFileSync(d + s + '/script.json', 'utf8')).sections || []).map(x => x.decor)));
 };
 
 export const restantes = () => { const u = new Set(utilisees()); return ANECDOTES.filter(a => !u.has(a.id)); };
 
-const choisir = l => {
+export const choisir = l => {
   const type = a => JSON.stringify(a.a) + JSON.stringify(a.b);
   const r = [];
   for (const a of l) if (r.length < 3 && !r.some(x => x.d === a.d || type(x) === type(a))) r.push(a);

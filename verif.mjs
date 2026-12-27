@@ -24,6 +24,13 @@ for (const a of A) {
     if ((t.match(/\*/g) || []).length !== 2) dit(a.id, 'etoiles', t);
   }
 }
+const ANCIENNES = 30;
+for (const a of A.slice(ANCIENNES)) {
+  const sites = new Set((a.src || []).map(u => { try { return new URL(u).hostname.replace('www.', ''); } catch { return ''; } }).filter(Boolean));
+  if (sites.size < 2) dit(a.id, 'il faut 2 sites differents dans src');
+  if (a.ti.length > 75) dit(a.id, 'titre trop long');
+  if (a.l.length < 4 || a.l.length > 5) dit(a.id, '4 ou 5 phrases');
+}
 if (new Set(A.map(a => a.id)).size !== A.length) dit('doublon');
 const lieux = fs.readFileSync(R + 'moteur/lieux.js', 'utf8');
 for (const a of A) if (!lieux.includes('\n  ' + a.d + ': ')) dit(a.id, 'decor inconnu', a.d);

@@ -60,15 +60,18 @@ try {
     aReprendre = ligne('scripts ecrits mais pas publies :').split(' ; ').filter(x => x && x !== 'aucun');
   }
   if (prevues >= 4) bilan.push(prevues + ' vidéos déjà programmées : rien à faire aujourd\'hui.');
-  else for (let i = 0; i < MAX; i++) {
+  else for (let i = 0, faites = 0, secours = 2; faites < MAX; i++) {
     let slug = aReprendre[i];
     try {
       if (!slug) slug = ecrire();
       await fabriquer(slug);
+      faites++;
     } catch (e) {
       echecs++;
       bilan.push('ECHEC ' + (slug || 'écriture') + ' : ' + e.message);
       if (/^GRAVE|^PLUS ASSEZ/.test(e.message)) break;
+      if (/^rendu/.test(e.message) && secours-- > 0) continue;
+      faites++;
     }
   }
 } catch (e) {

@@ -189,5 +189,5 @@ export const ANECDOTES = [
     ['En 1963, elle est toute *grise* !', 'fier', 'reflechit', { gros: ['GRISE', '#d8d8e0', 'grise'] }],
     ['Dès le numéro suivant, elle devient *dorée*.', 'surpris', 'bravo', { carte: ['1963', 'grise, puis dorée', J] }],
     ['Dans l\'histoire, c\'est sa petite amie qui lui *conseille* cette couleur.', 'ecoute', 'idee'],
-    ['En vrai, le gris posait des soucis à l\'*imprimerie*, comme pour Hulk.', 'chuchote', 'surpris']] }
+    ['En vrai, le gris posait des soucis à l\'*imprimerie*, comme pour Hulk.', 'chuchote', 'surpris']] },
 ];
