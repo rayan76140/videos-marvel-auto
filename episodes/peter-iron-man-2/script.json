@@ -1,0 +1,216 @@
+{
+ "genre": "theorie",
+ "anecdotes": [
+  "peter-iron-man-2",
+  "marteau-semblant",
+  "peuple-groot"
+ ],
+ "sujet": "Spider-Man était déjà caché dans Iron Man 2 / Captain America a fait semblant avec le marteau de Thor / Il existait des milliers de Groot",
+ "titre_youtube": "Spider-Man était déjà caché dans Iron Man 2 ? 3 théories Marvel",
+ "legende": "Spider-Man était déjà caché dans Iron Man 2 ? Et la théorie numéro 3 est encore plus folle. Tu y crois ? Théories de fans, rien d'officiel. Vidéo de fan, non officielle. #marvel #mcu #theorie #cinema #comics",
+ "miniature_ms": 2000,
+ "sections": [
+  {
+   "decor": "monde_lune",
+   "nombre": "3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "objet": "comics",
+   "lignes": [
+    {
+     "t": "Trois *théories* Marvel qui changent tout.",
+     "a": "surpris raconte@secrets raconte@marvel"
+    },
+    {
+     "t": "Et la dernière : Groot n'était peut-être pas *seul*.",
+     "a": "chuchote",
+     "plan": "duo"
+    }
+   ]
+  },
+  {
+   "decor": "expoNocturne",
+   "a": {
+    "haut": "#3a6fc0",
+    "cheveux": "#5a3820",
+    "coupe": "raie",
+    "yeux": "#6a4a2a"
+   },
+   "b": {
+    "haut": "#e8402e",
+    "cheveux": "#5a3820",
+    "coupe": "raie",
+    "taille": 0.72
+   },
+   "objetB": "masque",
+   "arrive": 1,
+   "lignes": [
+    {
+     "t": "Théorie numéro un : et si Spider-Man était *déjà* là, caché dans Iron Man 2 ?",
+     "a": "raconte",
+     "b": ""
+    },
+    {
+     "t": "Un petit garçon masqué tient tête à un robot, et Iron Man le *sauve*.",
+     "a": "montre",
+     "b": "fier"
+    },
+    {
+     "t": "Les fans ont fait le calcul : son âge et le quartier *collent*.",
+     "a": "reflechit",
+     "b": "oui",
+     "carte": [
+      "Le Queens",
+      "le quartier de Peter",
+      "#ffc83a"
+     ]
+    },
+    {
+     "t": "Et en 2017, Tom Holland a *confirmé* : c'était bien Peter Parker !",
+     "a": "surpris",
+     "b": "fete",
+     "gros": [
+      "CONFIRMÉ !",
+      "#7dff5a",
+      "confirme"
+     ]
+    }
+   ]
+  },
+  {
+   "decor": "salonPanorama",
+   "a": {
+    "haut": "#3a5a9a",
+    "cheveux": "#c89a50",
+    "coupe": "raie",
+    "yeux": "#4a88c8",
+    "carrure": 1.15
+   },
+   "b": {
+    "haut": "#7a2a3a",
+    "cheveux": "#d8b060",
+    "coupe": "raie",
+    "barbe": 1,
+    "yeux": "#4a88c8",
+    "carrure": 1.16
+   },
+   "lignes": [
+    {
+     "t": "Théorie numéro deux : Captain America a fait *semblant* de ne pas pouvoir lever le marteau.",
+     "a": "raconte",
+     "b": "ecoute"
+    },
+    {
+     "t": "À la fête des Avengers, il tire, et le marteau bouge d'un *cheveu*.",
+     "a": "montre",
+     "b": "choque",
+     "gros": [
+      "IL BOUGE !",
+      "#ff5a3c",
+      "cheveu"
+     ]
+    },
+    {
+     "t": "Regarde Thor : d'un coup, il ne *sourit* plus.",
+     "a": "designe",
+     "b": "peur"
+    },
+    {
+     "t": "La théorie : il se serait arrêté pour ne pas *vexer* son ami.",
+     "a": "chuchote",
+     "b": "triste"
+    },
+    {
+     "t": "Plus tard, les réalisateurs d'Endgame ont dit y croire *aussi*.",
+     "a": "fier",
+     "b": "bravo"
+    }
+   ]
+  },
+  {
+   "decor": "classeSpatiale",
+   "a": {
+    "femme": 1,
+    "haut": "#e8a030",
+    "veste": "#3a7a6a",
+    "cheveux": "#5a2a1a",
+    "coupe": "chignon",
+    "lunettes": "#2a1c16"
+   },
+   "b": {
+    "haut": "#6a4ac8",
+    "cheveux": "#2a1c14",
+    "coupe": "boucle",
+    "peau": "#a8683f",
+    "taille": 0.74
+   },
+   "objetB": "arbre",
+   "lignes": [
+    {
+     "t": "Théorie numéro trois : et si le peuple de Groot était *célèbre* dans toute la galaxie ?",
+     "a": "raconte",
+     "b": "ecoute"
+    },
+    {
+     "t": "L'indice ? Thor comprend Groot, et dit l'avoir appris à l'*école*.",
+     "a": "idee",
+     "b": "oui",
+     "carte": [
+      "Option Groot",
+      "au programme sur Asgard",
+      "#ffc83a"
+     ]
+    },
+    {
+     "t": "Or, on n'enseigne pas une langue que *personne* ne parle !",
+     "a": "non",
+     "b": "reflechit"
+    },
+    {
+     "t": "Il y avait peut-être des *milliers* de Groot, partout.",
+     "a": "surpris",
+     "b": "choque",
+     "gros": [
+      "DES MILLIERS",
+      "#7dff5a",
+      "milliers"
+     ]
+    },
+    {
+     "t": "C'est notre théorie maison. Ou alors, Thor *blaguait* !",
+     "a": "rit",
+     "b": "hausse"
+    }
+   ]
+  },
+  {
+   "decor": "monde_bonbons",
+   "nombre": "?/3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "lignes": [
+    {
+     "t": "Alors, tu crois à *combien* de théories sur trois ?",
+     "a": "hausse"
+    },
+    {
+     "t": "Donne ta *théorie* en commentaire, et abonne-toi pour la suite !",
+     "a": "montre fete@abonne",
+     "plan": "duo"
+    }
+   ]
+  }
+ ]
+}
