@@ -1,0 +1,217 @@
+{
+ "genre": "anecdote",
+ "anecdotes": [
+  "ruffalo-direct",
+  "jackman-loups",
+  "plateau-repas"
+ ],
+ "sujet": "Mark Ruffalo a filmé Thor en direct sans le savoir / Hugh Jackman s'est trompé d'animal pour Wolverine / La scène du plateau de Spider-Man est réelle",
+ "titre_youtube": "Mark Ruffalo a filmé Thor en direct sans le savoir (et 2 autres secrets Marvel)",
+ "legende": "Mark Ruffalo a filmé Thor en direct sans le savoir ! Et le numéro 3 est encore plus fou. Tu en connaissais combien ? Vidéo de fan, non officielle. #marvel #mcu #anecdotes #cinema #comics",
+ "miniature_ms": 2000,
+ "sections": [
+  {
+   "decor": "monde_canyon",
+   "nombre": "3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "objet": "comics",
+   "lignes": [
+    {
+     "t": "Trois anecdotes Marvel qui vont te *retourner* le cerveau.",
+     "a": "surpris raconte@secrets raconte@marvel"
+    },
+    {
+     "t": "Et le dernier, cette scène n'a *aucun* trucage numérique.",
+     "a": "chuchote",
+     "plan": "duo"
+    }
+   ]
+  },
+  {
+   "decor": "tapisRouge",
+   "a": {
+    "haut": "#3a3a4a",
+    "veste": "#2f4a5a",
+    "cravate": "#5a2a3a",
+    "cheveux": "#3a2a22",
+    "coupe": "boucle",
+    "barbe": 1
+   },
+   "b": {
+    "haut": "#3a4a6a",
+    "casquette": "#2a2a3a",
+    "cheveux": "#5a4030",
+    "barbe": "bouc"
+   },
+   "objet": "telephone",
+   "arrive": 3,
+   "lignes": [
+    {
+     "t": "Secret numéro un : Mark Ruffalo, l'acteur de Hulk, a diffusé un film Marvel *par accident*.",
+     "a": "raconte",
+     "b": ""
+    },
+    {
+     "t": "À l'avant-première de Thor Ragnarok, il lance un *direct* sur Instagram.",
+     "a": "montre",
+     "b": ""
+    },
+    {
+     "t": "Puis il range son téléphone dans sa poche, *sans* couper !",
+     "a": "tient",
+     "b": "",
+     "gros": [
+      "OUPS !",
+      "#ff5a3c",
+      "sans"
+     ]
+    },
+    {
+     "t": "Des milliers de fans entendent le *début* du film, gratuitement.",
+     "a": "choque",
+     "b": "choque"
+    },
+    {
+     "t": "Il croyait être *viré*, mais Marvel a trouvé ça génial.",
+     "a": "peur rit@genial",
+     "b": "non bravo@genial"
+    }
+   ]
+  },
+  {
+   "decor": "foretNeige",
+   "a": {
+    "haut": "#e8e0d0",
+    "cheveux": "#2a1c14",
+    "coupe": "court",
+    "barbe": 1,
+    "yeux": "#6a7a3a",
+    "carrure": 1.14
+   },
+   "b": {
+    "haut": "#5a6a48",
+    "casquette": "#8a3a2a",
+    "cheveux": "#6a5040",
+    "barbe": 1
+   },
+   "objet": "comics",
+   "arrive": 2,
+   "lignes": [
+    {
+     "t": "Secret numéro deux : pour jouer Wolverine, Hugh Jackman a étudié le *mauvais* animal.",
+     "a": "raconte",
+     "b": ""
+    },
+    {
+     "t": "Il pense que son personnage vient du *loup*, alors il regarde des documentaires sur les loups.",
+     "a": "reflechit",
+     "b": ""
+    },
+    {
+     "t": "Sur le plateau, le réalisateur ne comprend pas sa *démarche* bizarre.",
+     "a": "fier",
+     "b": "hausse"
+    },
+    {
+     "t": "Sauf qu'un wolverine, c'est un *glouton*, un vrai petit animal !",
+     "a": "choque",
+     "b": "idee",
+     "gros": [
+      "UN GLOUTON !",
+      "#ffc83a",
+      "glouton"
+     ]
+    },
+    {
+     "t": "Le réalisateur lui a répondu : va faire un tour au *zoo*.",
+     "a": "triste",
+     "b": "rit"
+    }
+   ]
+  },
+  {
+   "decor": "cantine",
+   "a": {
+    "haut": "#b8322a",
+    "cheveux": "#3a2418",
+    "coupe": "raie",
+    "yeux": "#4a78a8"
+   },
+   "b": {
+    "femme": 1,
+    "haut": "#8a5ad0",
+    "cheveux": "#c8401c",
+    "coupe": "long",
+    "yeux": "#4a8a4a"
+   },
+   "objet": "gateau",
+   "lignes": [
+    {
+     "t": "Secret numéro trois : dans Spider-Man, en 2002, Peter rattrape tout un *repas* sur un plateau.",
+     "a": "raconte",
+     "b": "bravo",
+     "carte": [
+      "2002",
+      "Spider-Man",
+      "#ffc83a"
+     ]
+    },
+    {
+     "t": "Tu penses que c'est fait par ordinateur ? *Non* !",
+     "a": "hausse",
+     "b": "non"
+    },
+    {
+     "t": "L'acteur, Tobey Maguire, l'a fait pour de *vrai*, avec le plateau collé à sa main.",
+     "a": "montre",
+     "b": "surpris"
+    },
+    {
+     "t": "Il a fallu seize heures, et *156* prises !",
+     "a": "triste",
+     "b": "choque",
+     "gros": [
+      "156 PRISES",
+      "#ff5a3c",
+      "156"
+     ]
+    },
+    {
+     "t": "Tout ça pour quelques *secondes* de film.",
+     "a": "fier",
+     "b": "rit"
+    }
+   ]
+  },
+  {
+   "decor": "monde_banquise",
+   "nombre": "?/3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "lignes": [
+    {
+     "t": "Alors, tu en connaissais *combien* sur trois ?",
+     "a": "hausse"
+    },
+    {
+     "t": "Dis-le en *commentaire*, et abonne-toi pour la suite !",
+     "a": "montre fete@abonne",
+     "plan": "duo"
+    }
+   ]
+  }
+ ]
+}
