@@ -70,5 +70,14 @@
   "ignore": true,
   "voix": "gemini",
   "quand": "2026-12-29T17:30:00.000Z"
+ },
+ {
+  "slug": "holland-lycee",
+  "sujet": "Tom Holland a infiltré un vrai lycée / Nick Fury avait déjà le visage de Samuel L. Jackson / Vin Diesel a dit « Je s'appelle Groot » plus de 1000 fois",
+  "compte": "6b318409ff36e1dda2037cae",
+  "service": "tiktok",
+  "post": "6b33b27e8c7ad6599fc1386d",
+  "voix": "gemini",
+  "quand": "2026-12-30T11:30:00.000Z"
  }
 ]

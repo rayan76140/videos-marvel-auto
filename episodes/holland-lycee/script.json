@@ -1,0 +1,217 @@
+{
+ "genre": "anecdote",
+ "anecdotes": [
+  "holland-lycee",
+  "nick-fury-visage",
+  "groot-mille-fois"
+ ],
+ "sujet": "Tom Holland a infiltré un vrai lycée / Nick Fury avait déjà le visage de Samuel L. Jackson / Vin Diesel a dit « Je s'appelle Groot » plus de 1000 fois",
+ "titre_youtube": "Tom Holland a infiltré un vrai lycée (et 2 autres secrets Marvel)",
+ "legende": "Tom Holland a infiltré un vrai lycée ! Et le numéro 3 est encore plus fou. Tu en connaissais combien ? Vidéo de fan, non officielle. #marvel #mcu #anecdotes #cinema #comics",
+ "miniature_ms": 2000,
+ "sections": [
+  {
+   "decor": "monde_jungle",
+   "nombre": "3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "objet": "comics",
+   "lignes": [
+    {
+     "t": "Si tu connais ces trois *secrets* Marvel, tu es un vrai fan.",
+     "a": "surpris raconte@secrets raconte@marvel"
+    },
+    {
+     "t": "Et le dernier, il a répété la *même* phrase plus de mille fois.",
+     "a": "chuchote",
+     "plan": "duo"
+    }
+   ]
+  },
+  {
+   "decor": "couloirCasiers",
+   "a": {
+    "haut": "#3a6fc0",
+    "cheveux": "#5a3820",
+    "coupe": "raie",
+    "yeux": "#6a4a2a"
+   },
+   "b": {
+    "haut": "#4a8a44",
+    "cheveux": "#1c1420",
+    "coupe": "boucle",
+    "peau": "#9a6244"
+   },
+   "objet": "comics",
+   "lignes": [
+    {
+     "t": "Secret numéro un : pour préparer Spider-Man, Tom Holland est retourné au *lycée*, en secret.",
+     "a": "chuchote",
+     "b": "ecoute"
+    },
+    {
+     "t": "Un lycée scientifique de New York, avec un faux accent *américain*.",
+     "a": "raconte",
+     "b": "reflechit"
+    },
+    {
+     "t": "On lui demande son nom, il panique et invente : *Ben* Perkins !",
+     "a": "peur",
+     "b": "designe",
+     "gros": [
+      "BEN PERKINS",
+      "#ffc83a",
+      "Ben"
+     ]
+    },
+    {
+     "t": "Il finit par avouer à un élève : en fait, je suis *Spider-Man*.",
+     "a": "chuchote",
+     "b": "surpris"
+    },
+    {
+     "t": "Et l'élève ne l'a *pas* cru une seconde.",
+     "a": "hausse",
+     "b": "rit"
+    }
+   ]
+  },
+  {
+   "decor": "boutiqueComics",
+   "a": {
+    "haut": "#1c1826",
+    "veste": "#2a2a3a",
+    "cravate": "#8a2a2a",
+    "coupe": "chauve",
+    "cheveux": "#1c1420",
+    "barbe": "bouc",
+    "peau": "#7a4a30",
+    "lunettes": "#1c1826"
+   },
+   "b": {
+    "haut": "#d86a3a",
+    "cheveux": "#6a4a30",
+    "coupe": "court",
+    "barbe": 1
+   },
+   "objet": "comics",
+   "objetB": "crayon",
+   "lignes": [
+    {
+     "t": "Secret numéro deux : les comics ont choisi l'acteur de Nick Fury *avant* le cinéma.",
+     "a": "ecoute",
+     "b": "raconte"
+    },
+    {
+     "t": "En 2002, un dessinateur donne à Nick Fury le *visage* de Samuel L. Jackson.",
+     "a": "ecoute",
+     "b": "ecrit",
+     "carte": [
+      "2002",
+      "The Ultimates",
+      "#ffc83a"
+     ]
+    },
+    {
+     "t": "L'acteur tombe dessus par hasard, dans une *boutique* de comics.",
+     "a": "montre",
+     "b": "ecoute"
+    },
+    {
+     "t": "Il se reconnaît *direct*.",
+     "a": "surpris",
+     "b": "peur",
+     "gros": [
+      "C'EST MOI ?!",
+      "#ff5a3c",
+      "direct"
+     ]
+    },
+    {
+     "t": "Six ans plus tard, il joue le *vrai* Nick Fury dans Iron Man.",
+     "a": "fier",
+     "b": "bravo"
+    }
+   ]
+  },
+  {
+   "decor": "serre",
+   "a": {
+    "haut": "#e8e4dc",
+    "coupe": "chauve",
+    "cheveux": "#3a2a20",
+    "peau": "#d8a078",
+    "carrure": 1.2
+   },
+   "b": {
+    "haut": "#2f8f8a",
+    "cheveux": "#b8b4ac",
+    "coupe": "court",
+    "yeux": "#4a78a8"
+   },
+   "objet": "micro",
+   "objetB": "arbre",
+   "lignes": [
+    {
+     "t": "Secret numéro trois : Groot ne dit presque qu'*une* phrase dans tout le film.",
+     "a": "raconte",
+     "b": "montre"
+    },
+    {
+     "t": "Facile à enregistrer, tu te dis ? Pas du *tout*.",
+     "a": "non",
+     "b": "hausse"
+    },
+    {
+     "t": "Son acteur, Vin Diesel, l'a répétée plus de *mille* fois !",
+     "a": "choque",
+     "b": "fete",
+     "gros": [
+      "1000 FOIS",
+      "#7dff5a",
+      "mille"
+     ]
+    },
+    {
+     "t": "Une fois triste, une fois en colère, une fois *joyeux*.",
+     "a": "triste colere@colere fete@joyeux",
+     "b": "ecoute"
+    },
+    {
+     "t": "Et il l'a même enregistrée en *plusieurs* langues.",
+     "a": "fier",
+     "b": "bravo"
+    }
+   ]
+  },
+  {
+   "decor": "monde_volcan",
+   "nombre": "?/3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "lignes": [
+    {
+     "t": "Alors, tu en connaissais *combien* sur trois ?",
+     "a": "hausse"
+    },
+    {
+     "t": "Dis-le en *commentaire*, et abonne-toi pour la suite !",
+     "a": "montre fete@abonne",
+     "plan": "duo"
+    }
+   ]
+  }
+ ]
+}
