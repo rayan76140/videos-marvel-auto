@@ -1,0 +1,217 @@
+{
+ "genre": "anecdote",
+ "anecdotes": [
+  "je-taime-3000",
+  "loki-thor",
+  "simu-liu-tweet"
+ ],
+ "sujet": "D'où vient vraiment « Je t'aime 3000 » / L'acteur de Loki voulait jouer Thor / Il a demandé son rôle à Marvel sur Twitter",
+ "titre_youtube": "D'où vient vraiment « Je t'aime 3000 » (et 2 autres secrets Marvel)",
+ "legende": "D'où vient vraiment « Je t'aime 3000 » ! Et le numéro 3 est encore plus fou. Tu en connaissais combien ? Vidéo de fan, non officielle. #marvel #mcu #anecdotes #cinema #comics",
+ "miniature_ms": 2000,
+ "sections": [
+  {
+   "decor": "monde_cristaux",
+   "nombre": "3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "objet": "comics",
+   "lignes": [
+    {
+     "t": "Trois secrets Marvel que *personne* ne raconte.",
+     "a": "surpris raconte@secrets raconte@marvel"
+    },
+    {
+     "t": "Et le dernier, il a demandé son rôle sur *Twitter*.",
+     "a": "chuchote",
+     "plan": "duo"
+    }
+   ]
+  },
+  {
+   "decor": "chambreEnfant",
+   "a": {
+    "haut": "#f4eee0",
+    "veste": "#a8702a",
+    "cravate": "#2f6f8f",
+    "cheveux": "#24150f",
+    "barbe": "bouc",
+    "yeux": "#4a2c18"
+   },
+   "b": {
+    "haut": "#ff9ac0",
+    "cheveux": "#5a3820",
+    "coupe": "long",
+    "femme": 1,
+    "taille": 0.7
+   },
+   "objetB": "fleur",
+   "lignes": [
+    {
+     "t": "Secret numéro un : dans Endgame, la phrase « je t'aime *trois mille* » n'était pas dans le script de départ.",
+     "a": "raconte",
+     "b": "ecoute"
+    },
+    {
+     "t": "À la base, les scénaristes avaient écrit : je t'aime *des tonnes*.",
+     "a": "hausse",
+     "b": "ecoute"
+    },
+    {
+     "t": "Mais les enfants de Robert Downey Junior disent *3000* à leur père.",
+     "a": "parle",
+     "b": "montre",
+     "gros": [
+      "3000",
+      "#ffc83a",
+      "3000"
+     ]
+    },
+    {
+     "t": "Les réalisateurs adorent, et la phrase entre dans le *film*.",
+     "a": "surpris",
+     "b": "fete"
+    },
+    {
+     "t": "Donc c'est une vraie phrase de *famille*.",
+     "a": "fier",
+     "b": "bravo"
+    }
+   ]
+  },
+  {
+   "decor": "salleTrone",
+   "a": {
+    "haut": "#2f7a4a",
+    "cheveux": "#c8a058",
+    "coupe": "boucle",
+    "yeux": "#4a88b8"
+   },
+   "b": {
+    "haut": "#f0ece0",
+    "veste": "#5a4a3a",
+    "cravate": "#3a5a8a",
+    "cheveux": "#c8a070",
+    "coupe": "raie"
+   },
+   "objet": "marteau",
+   "lignes": [
+    {
+     "t": "Secret numéro deux : Tom Hiddleston, l'acteur de Loki, a auditionné pour jouer... *Thor* !",
+     "a": "montre",
+     "b": "ecoute"
+    },
+    {
+     "t": "Il s'entraîne dur, et passe l'essai avec des cheveux blonds et le *marteau*.",
+     "a": "fier",
+     "b": "reflechit"
+    },
+    {
+     "t": "Puis le téléphone sonne : tu ne seras *pas* Thor.",
+     "a": "triste",
+     "b": "non",
+     "gros": [
+      "PERDU ?",
+      "#ff5a3c",
+      "pas"
+     ]
+    },
+    {
+     "t": "Tu seras son frère, *Loki*.",
+     "a": "surpris",
+     "b": "idee"
+    },
+    {
+     "t": "Il n'avait même *jamais* auditionné pour ce rôle.",
+     "a": "fete",
+     "b": "bravo"
+    }
+   ]
+  },
+  {
+   "decor": "portVille",
+   "a": {
+    "haut": "#c8322a",
+    "cheveux": "#14101a",
+    "coupe": "raie",
+    "peau": "#eebf94",
+    "yeux": "#3a2418",
+    "carrure": 1.08
+   },
+   "b": {
+    "haut": "#3a4a6a",
+    "casquette": "#2a2a3a",
+    "cheveux": "#5a4030",
+    "barbe": "bouc"
+   },
+   "objet": "telephone",
+   "arrive": 2,
+   "lignes": [
+    {
+     "t": "Secret numéro trois : Simu Liu a demandé son rôle à Marvel... avec un *tweet*.",
+     "a": "tient",
+     "b": ""
+    },
+    {
+     "t": "En 2018, il écrit : alors Marvel, on se *parle*, ou quoi ?",
+     "a": "montre",
+     "b": "",
+     "carte": [
+      "2018",
+      "un simple tweet",
+      "#7fd4ff"
+     ]
+    },
+    {
+     "t": "Sept mois plus tard, il est choisi pour jouer *Shang-Chi* !",
+     "a": "fete",
+     "b": "designe",
+     "gros": [
+      "SHANG-CHI",
+      "#ffc83a",
+      "shang"
+     ]
+    },
+    {
+     "t": "Marvel jure n'avoir vu le tweet qu'*après*.",
+     "a": "hausse",
+     "b": "non"
+    },
+    {
+     "t": "Et lui a simplement répondu : merci de m'avoir *rappelé*.",
+     "a": "rit",
+     "b": "rit"
+    }
+   ]
+  },
+  {
+   "decor": "monde_automne",
+   "nombre": "?/3",
+   "a": {
+    "haut": "#2f68b8",
+    "bas": "#34406a",
+    "cheveux": "#4a2a18",
+    "cape": "#b8281f",
+    "chaussures": "#d8d0c0",
+    "yeux": "#4a6a3a"
+   },
+   "lignes": [
+    {
+     "t": "Alors, tu en connaissais *combien* sur trois ?",
+     "a": "hausse"
+    },
+    {
+     "t": "Dis-le en *commentaire*, et abonne-toi pour la suite !",
+     "a": "montre fete@abonne",
+     "plan": "duo"
+    }
+   ]
+  }
+ ]
+}
